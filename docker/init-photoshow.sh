@@ -5,7 +5,7 @@
 
 PHOTOSHOW_ROOT="/opt/PhotoShow"
 for dir in Photos generated/Thumbs generated/Conf; do
-    [ ! -e ${PHOTOSHOW_ROOT}"/"${dir} ] && mkdir 
+    [ ! -e ${PHOTOSHOW_ROOT}"/"${dir} ] && mkdir -p ${PHOTOSHOW_ROOT}"/"${dir}
 done
 
 chgrp -R www-data ${PHOTOSHOW_ROOT}
