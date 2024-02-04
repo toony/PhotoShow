@@ -33,7 +33,12 @@ ADD fpm.conf /etc/php/7.4/fpm/pool.d/photoshow.conf
 RUN sed -i -e 's/^\(\[supervisord\]\)$/\1\nnodaemon=true/' /etc/supervisor/supervisord.conf
 ADD supervisor.conf /etc/supervisor/conf.d/photoshow.conf
 
+COPY init-photoshow.sh /init-photoshow.sh
+RUN chmod +x /init-photoshow.sh
+
 VOLUME ["/opt/PhotoShow", "/var/log"]
 EXPOSE 80
 
+ENTRYPOINT ["/init-photoshow.sh"]
 CMD /usr/bin/supervisord
+
