@@ -1,3 +1,9 @@
+[![Status: archived](https://img.shields.io/badge/status-archived-lightgrey.svg)]()
+
+> **⚠️ This repository is archived and no longer maintained.**
+> This is a fork of [thibaud-rohmer/PhotoShow](https://github.com/thibaud-rohmer/PhotoShow) that is no longer worked on.
+> Please refer to the [upstream project](https://github.com/thibaud-rohmer/PhotoShow) for updates and issues.
+
 # PhotoShow 3.0
 
 ## Website
